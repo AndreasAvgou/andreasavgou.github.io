@@ -1,534 +1,201 @@
 <!DOCTYPE html>
-<html lang="el">
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title id="title">Projects | Andreas Avgoustis</title>
-    
-    <!-- SEO Tags -->
-    <meta name="description" content="Explore the research and technical projects of Andreas Avgoustis in Machine Learning, Deep Learning, and Computer Vision." />
-    <meta name="keywords" content="Andreas Avgoustis, Projects, Machine Learning, Deep Learning, Computer Vision, VLM, PyTorch, System Programming" />
-    <meta name="author" content="Andreas Avgoustis" />
-    <meta name="robots" content="index, follow" />
-
-    <!-- LinkedIn / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://andreasavgou.github.io/projects" />
-    <meta property="og:title" content="Andreas Avgoustis | Research & Projects" />
-    <meta property="og:description" content="Explore my research projects in Deep Learning, Bioinformatics, Healthcare AI and System Programming." />
-    <meta property="og:image" content="https://andreasavgou.github.io/static/assets/img/preview-banner.jpg" />
-
-    <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet" />
-    <link type="text/css" href="static/css/styles.css" rel="stylesheet" />
-    <link type="text/css" href="static/css/main.css" rel="stylesheet" />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script>
-        (function() {
-            const savedTheme = localStorage.getItem('theme') || 'light';
-            document.documentElement.setAttribute('data-theme', savedTheme);
-        })();
-    </script>
-    <!-- Google tag -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9KP8BZ11J3"></script>
-    <script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Andreas Avgoustis</title>
+  <meta name="description" content="Research and software projects by Andreas Avgoustis in deep learning, bioinformatics, healthcare AI and system programming.">
+  <meta name="author" content="Andreas Avgoustis">
+  <link rel="canonical" href="https://andreasavgou.github.io/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://andreasavgou.github.io/projects.html">
+  <meta property="og:title" content="Projects | Andreas Avgoustis">
+  <meta property="og:description" content="Research and software projects by Andreas Avgoustis in deep learning, bioinformatics, healthcare AI and system programming.">
+  <meta property="og:image" content="https://andreasavgou.github.io/static/assets/img/preview-banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="static/assets/favicon.ico">
+  <link rel="preload" href="static/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="static/css/site.css">
+  <script>
+    (function (d) {
+      var saved; try { saved = localStorage.getItem('theme'); } catch (e) {}
+      d.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      d.classList.add('js');
+    })(document.documentElement);
+  </script>
+  <!-- Google Analytics: live site only, so local previews are not counted -->
+  <script>
+    if (location.hostname === 'andreasavgou.github.io') {
+      var ga = document.createElement('script');
+      ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-9KP8BZ11J3';
+      document.head.appendChild(ga);
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      function gtag() { dataLayer.push(arguments); }
       gtag('js', new Date());
-    
       gtag('config', 'G-9KP8BZ11J3');
-    </script>
+    }
+  </script>
+  <script src="static/js/site.js" defer></script>
+  <script src="static/js/hero.js" defer></script>
 </head>
-<body id="page-top">
-    <button id="scrollTop" class="btn btn-primary shadow" style="position:fixed; bottom:20px; right:20px; display:none; border-radius:50%; width:45px; height:45px; z-index:9999;">
-        <i class="bi bi-arrow-up"></i>
-    </button>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <div id="progress-container" style="position:fixed; top:0; left:0; width:100%; height:4px; z-index:20000;">
-        <div id="progress-bar" style="height:100%; width:0%; background:var(--accent-blue);"></div>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html">Andreas Avgoustis</a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="publications.html">Publications</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="cv.html">Curriculum Vitae</a>
+      </nav>
+      <button class="icon-btn theme-btn" type="button" aria-label="Switch theme">
+        <svg class="i moon" aria-hidden="true"><use href="static/assets/icons.svg#moon-stars-fill"/></svg>
+        <svg class="i sun" aria-hidden="true"><use href="static/assets/icons.svg#sun-fill"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+        <svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#list"/></svg>
+      </button>
     </div>
+  </header>
 
-    <!-- Navigation-->
-    <nav class="header navbar navbar-expand-lg navbar-light fixed-top shadow-sm" id="mainNav">
-        <div class="container px-4 px-lg-5">
-            <a id="page-top-title" class="navbar-brand fw-bold" href="index.html"></a>
-            <button class="navbar-toggler" type="button" 
-                data-bs-toggle="collapse" 
-                data-bs-target="#navbarResponsive" 
-                aria-controls="navbarResponsive" 
-                aria-expanded="false" 
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto my-2 my-lg-0">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="publications.html">Publications</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="cv.html">Curriculum Vitae</a></li>
-                    <li class="nav-item"><button id="theme-toggle" class="nav-link"><span id="theme-icon">🌙</span></button></li>
-                </ul>
-            </div>
+  <main id="main">
+    <section class="hero small">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Projects</h1>
+          <p class="lead">Bridging the gap between academic research and real-world applications</p>
         </div>
-    </nav>
-
-    <!-- Header -->
-    <section class="top-section mt-5 pt-4" style="min-height: 250px;">
-        <div id="particles-js"></div>
-        <div class="top-section-content text-center">
-            <div class="container px-4 px-lg-5">
-                <h1 class="display-5 fw-bold text-white mb-2" style="text-shadow: 0 2px 10px rgba(0,0,0,0.3);">Projects</h1>
-                <p class="lead text-white-50 mb-0">Bridging the gap between academic research and real-world applications</p>
-            </div>
-        </div>
+        <div class="chip" aria-hidden="true"><span><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#cpu-fill"/></svg></span></div>
+      </div>
     </section>
+    <div class="wrap stack">
+      <h2 class="group-title"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#cpu-fill"/></svg>Machine &amp; Deep Learning</h2>
+      <div class="group">
+        <article class="card project">
+          <h3>Models and Applications for Lip Reading and Voice Reproduction</h3>
+          <dl>
+            <div><dt>The challenge</dt><dd>Building a multi-modal temporal model to interpret lip movements from video frames without audio.</dd></div>
+            <div><dt>Architecture</dt><dd>Utilized Visual Language Model (VLM) stacked with Retrieval-Augmented Generation (RAG) and Greek Large Language Model for sequence modeling.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Tech stack"><li class="tag">Python</li><li class="tag">PyTorch</li><li class="tag">OpenCV</li><li class="tag">CUDA</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Models-and-Applications-for-lip-reading-and-voice-reproduction" aria-label="Code on GitHub: Models and Applications for Lip Reading and Voice Reproduction"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#github"/></svg>Code</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Single Cell RNA Seq Classification</h3>
+          <dl>
+            <div><dt>The challenge</dt><dd>Classifying brain cell lineages (such as Astrocytes, Neurons, Microglia, etc.) from high-dimensional single-cell RNA-sequencing (scRNA-seq) data.</dd></div>
+            <div><dt>Architecture</dt><dd>Developed a Joint Autoencoder &amp; Classifier that operates on ~16,678-dimensional gene expression profiles.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Tech stack"><li class="tag">Python</li><li class="tag">TensorFlow</li><li class="tag">NumPy</li><li class="tag">Scikit-Learn</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Single-Cell-RNA-Seq-Classification/tree/main" aria-label="Code on GitHub: Single Cell RNA Seq Classification"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#github"/></svg>Code</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Optimization of Healthcare Process Management using Machine Learning</h3>
+          <dl>
+            <div><dt>The challenge</dt><dd>Managing asynchronous streaming structures inside healthcare systems without encountering data starvation bottlenecks.</dd></div>
+            <div><dt>Architecture</dt><dd>Constructed a high-throughput, non-blocking asynchronous processor leveraging virtual threads and structured data access wrappers.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Tech stack"><li class="tag">Python</li><li class="tag">TensorFlow</li><li class="tag">XGBoost</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Optimization-of-healthcare-process-management-using-machine-learning" aria-label="Code on GitHub: Optimization of Healthcare Process Management using Machine Learning"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#github"/></svg>Code</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Identifying Earthquakes in Low-Cost Sensor Signals Contaminated with Vehicular Noise</h3>
+          <dl>
+            <div><dt>The challenge</dt><dd>Filtering out heavy structural and environmental traffic noise arrays from low-cost seismic sensors to accurately classify seismic anomalies.</dd></div>
+            <div><dt>Architecture</dt><dd>Implemented short-time customized Deep Convolutional Networks for spectral signal filtering.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Tech stack"><li class="tag">Python</li><li class="tag">TensorFlow</li><li class="tag">ObsPy</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Identifying-Earthquakes-in-Low-Cost-Sensor-Signals-Contaminated-with-Vehicular-Noise/tree/main" aria-label="Code on GitHub: Identifying Earthquakes in Low-Cost Sensor Signals Contaminated with Vehicular Noise"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#github"/></svg>Code</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Dermoscopic Melanoma Image Classification</h3>
+          <dl>
+            <div><dt>The challenge</dt><dd>Training a robust model capable of diagnosing dermoscopic images with unbalanced class distributions.</dd></div>
+            <div><dt>Architecture</dt><dd>Built an ensemble architecture using pre-trained EfficientNet and Vision Transformer (ViT) nodes with focal loss optimization layers.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Tech stack"><li class="tag">Python</li><li class="tag">TensorFlow</li><li class="tag">Computer Vision</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Dermoscopic-Melanoma-Image-Classification" aria-label="Code on GitHub: Dermoscopic Melanoma Image Classification"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#github"/></svg>Code</a>
+          </div>
+        </article>
+      </div>
+      <h2 class="group-title"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#terminal-fill"/></svg>System Programming</h2>
+      <div class="group">
+        <article class="card project">
+          <h3>Crypto Analytics &amp; Prediction Platform</h3>
+          <dl>
+            <div><dt>The challenge</dt><dd>Orchestrating real-time data streaming architectures with strict low-latency ingestion barriers.</dd></div>
+            <div><dt>Architecture</dt><dd>Designed a distributed streaming node engine linked to concurrent analytical workers executing rapid time-series predictive modeling.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Tech stack"><li class="tag">Java</li><li class="tag">Spring Boot</li><li class="tag">Python</li><li class="tag">FastAPI</li><li class="tag">PostgreSQL</li><li class="tag">React</li><li class="tag">Tailwind CSS</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Crypto-Analytics-Prediction-Platform" aria-label="Code on GitHub: Crypto Analytics &amp; Prediction Platform"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#github"/></svg>Code</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Real time Monitoring System &amp; Feature Engineering</h3>
+          <dl>
+            <div><dt>The challenge</dt><dd>Executing intensive on-the-fly mathematical operations on telemetry data streams without impacting pipeline throughput.</dd></div>
+            <div><dt>Architecture</dt><dd>Architected a modular parallel data ingestion engine featuring dynamic windowing configurations for custom feature calculation.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Tech stack"><li class="tag">Python</li><li class="tag">FastAPI</li><li class="tag">NGINX</li><li class="tag">Grafana</li><li class="tag">SQLite</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Real-time-Monitoring-System-and-Feature-Engineering" aria-label="Code on GitHub: Real time Monitoring System &amp; Feature Engineering"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#github"/></svg>Code</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Intelligent Tax Filing</h3>
+          <dl>
+            <div><dt>The challenge</dt><dd>Parsing intricate legal constraint trees into deterministic software rule sets safely.</dd></div>
+            <div><dt>Architecture</dt><dd>Engineered a highly secure rule engine managing state transitions with zero external side effects and verifiable validation audits.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Tech stack"><li class="tag">Python</li><li class="tag">OpenAI</li><li class="tag">FastAPI</li><li class="tag">Docker</li><li class="tag">React</li><li class="tag">Shadcn UI</li><li class="tag">Tailwind CSS</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Intelligent-Tax-Filing" aria-label="Code on GitHub: Intelligent Tax Filing"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#github"/></svg>Code</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Tutoring System</h3>
+          <dl>
+            <div><dt>The challenge</dt><dd>Architecting an intelligent, personalized data relationship structure mapping real-time learning curves.</dd></div>
+            <div><dt>Architecture</dt><dd>Formulated a clean object-oriented data access engine deploying strict relational entity mappings for instant performance scoring.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Tech stack"><li class="tag">Java 25</li><li class="tag">Spring Boot 4</li><li class="tag">Hibernate</li><li class="tag">PostgreSQL</li><li class="tag">React</li><li class="tag">Shadcn UI</li><li class="tag">Docker</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Tutoring-System" aria-label="Code on GitHub: Tutoring System"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#github"/></svg>Code</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
 
-    <!-- Content-->
-    <section class="py-5" id="projects">
-        <div class="container px-4 px-lg-5">
-            
-            <header><h2 id="projects-subtitle" class="d-none"></h2></header>
-            <div class="main-body d-none" id="projects-md"></div>
-
-            <!--MACHINE & DEEP LEARNING -->
-            <div class="mb-4 mt-2">
-                <h2 class="fw-bold" style="color: var(--primary-navy); border-bottom: 2px solid var(--accent-blue); padding-bottom: 10px; display: inline-block;">
-                    <i class="bi bi-cpu-fill text-primary me-2"></i> Machine & Deep Learning
-                </h2>
-            </div>
-
-            <div class="row g-4">
-                
-                <!-- Project 1 -->
-                <div class="col-lg-6" data-aos="fade-up">
-                    <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 h-100 d-flex flex-column">
-                        <div class="card-body p-4 d-flex flex-column h-100">
-                            <h3 class="bihelab-title mt-1 mb-4" style="font-size: 1.4rem;">Models and Applications for Lip Reading and Voice Reproduction</h3>
-                            
-                            <div class="mb-3">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-bullseye text-danger me-2"></i>The Challenge:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Building a multi-modal temporal model to interpret lip movements from video frames without audio.
-                                </p>
-                            </div>
-                            <div class="mb-4">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-diagram-3-fill text-primary me-2"></i>Architecture:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Utilized Visual Language Model (VLM) stacked with Retrieval-Augmented Generation (RAG) and Greek Large Language Model for sequence modeling.
-                                </p>
-                            </div>
-
-                            <div class="pt-4 mt-auto border-top">
-                                <strong class="d-block mb-2" style="color: var(--primary-navy);">Tech Stack:</strong>
-                                <div class="mb-3">
-                                    <span class="vibrant-tag">Python</span>
-                                    <span class="vibrant-tag">PyTorch</span>
-                                    <span class="vibrant-tag">OpenCV</span>
-                                    <span class="vibrant-tag">CUDA</span>
-                                </div>
-                                <div class="text-end mt-2">
-                                    <a href="https://github.com/AndreasAvgou/Models-and-Applications-for-lip-reading-and-voice-reproduction" target="_blank" class="btn btn-sm text-white px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue); border-radius: 6px;">
-                                        <i class="bi bi-github me-2"></i>Code
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 h-100 d-flex flex-column">
-                        <div class="card-body p-4 d-flex flex-column h-100">
-                            <h3 class="bihelab-title mt-1 mb-4" style="font-size: 1.4rem;">Single Cell RNA Seq Classification</h3>
-                            
-                            <div class="mb-3">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-bullseye text-danger me-2"></i>The Challenge:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Classifying brain cell lineages (such as Astrocytes, Neurons, Microglia, etc.) from high-dimensional single-cell RNA-sequencing (scRNA-seq) data.
-                                </p>
-                            </div>
-                            <div class="mb-4">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-diagram-3-fill text-primary me-2"></i>Architecture:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Developed a Joint Autoencoder & Classifier that operates on ~16,678-dimensional gene expression profiles.
-                                </p>
-                            </div>
-
-                            <div class="pt-4 mt-auto border-top">
-                                <strong class="d-block mb-2" style="color: var(--primary-navy);">Tech Stack:</strong>
-                                <div class="mb-3">
-                                    <span class="vibrant-tag">Python</span>
-                                    <span class="vibrant-tag">TensorFlow</span>
-                                    <span class="vibrant-tag">NumPy</span>
-                                    <span class="vibrant-tag">Scikit-Learn</span>
-                                </div>
-                                <div class="text-end mt-2">
-                                    <a href="https://github.com/AndreasAvgou/Single-Cell-RNA-Seq-Classification/tree/main" target="_blank" class="btn btn-sm text-white px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue); border-radius: 6px;">
-                                        <i class="bi bi-github me-2"></i>Code
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="col-lg-6" data-aos="fade-up">
-                    <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 h-100 d-flex flex-column">
-                        <div class="card-body p-4 d-flex flex-column h-100">
-                            <h3 class="bihelab-title mt-1 mb-4" style="font-size: 1.4rem;">Optimization of Healthcare Process Management using Machine Learning</h3>
-                            
-                            <div class="mb-3">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-bullseye text-danger me-2"></i>The Challenge:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Managing asynchronous streaming structures inside healthcare systems without encountering data starvation bottlenecks.
-                                </p>
-                            </div>
-                            <div class="mb-4">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-diagram-3-fill text-primary me-2"></i>Architecture:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Constructed a high-throughput, non-blocking asynchronous processor leveraging virtual threads and structured data access wrappers.
-                                </p>
-                            </div>
-
-                            <div class="pt-4 mt-auto border-top">
-                                <strong class="d-block mb-2" style="color: var(--primary-navy);">Tech Stack:</strong>
-                                <div class="mb-3">
-                                    <span class="vibrant-tag">Python</span>
-                                    <span class="vibrant-tag">TensorFlow</span>
-                                    <span class="vibrant-tag">XGBoost</span>
-                                </div>
-                                <div class="text-end mt-2">
-                                    <a href="https://github.com/AndreasAvgou/Optimization-of-healthcare-process-management-using-machine-learning" target="_blank" class="btn btn-sm text-white px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue); border-radius: 6px;">
-                                        <i class="bi bi-github me-2"></i>Code
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 h-100 d-flex flex-column">
-                        <div class="card-body p-4 d-flex flex-column h-100">
-                            <h3 class="bihelab-title mt-1 mb-4" style="font-size: 1.4rem;">Identifying Earthquakes in Low-Cost Sensor Signals Contaminated with Vehicular Noise</h3>
-                            
-                            <div class="mb-3">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-bullseye text-danger me-2"></i>The Challenge:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Filtering out heavy structural and environmental traffic noise arrays from low-cost seismic sensors to accurately classify seismic anomalies.
-                                </p>
-                            </div>
-                            <div class="mb-4">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-diagram-3-fill text-primary me-2"></i>Architecture:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Implemented short-time customized Deep Convolutional Networks for spectral signal filtering.
-                                </p>
-                            </div>
-
-                            <div class="pt-4 mt-auto border-top">
-                                <strong class="d-block mb-2" style="color: var(--primary-navy);">Tech Stack:</strong>
-                                <div class="mb-3">
-                                    <span class="vibrant-tag">Python</span>
-                                    <span class="vibrant-tag">TensorFlow</span>
-                                    <span class="vibrant-tag">ObsPy</span>
-                                </div>
-                                <div class="text-end mt-2">
-                                    <a href="https://github.com/AndreasAvgou/Identifying-Earthquakes-in-Low-Cost-Sensor-Signals-Contaminated-with-Vehicular-Noise/tree/main" target="_blank" class="btn btn-sm text-white px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue); border-radius: 6px;">
-                                        <i class="bi bi-github me-2"></i>Code
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 5 -->
-                <div class="col-lg-6" data-aos="fade-up">
-                    <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 h-100 d-flex flex-column">
-                        <div class="card-body p-4 d-flex flex-column h-100">
-                            <h3 class="bihelab-title mt-1 mb-4" style="font-size: 1.4rem;">Dermoscopic Melanoma Image Classification</h3>
-                            
-                            <div class="mb-3">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-bullseye text-danger me-2"></i>The Challenge:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Training a robust model capable of diagnosing dermoscopic images with unbalanced class distributions.
-                                </p>
-                            </div>
-                            <div class="mb-4">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-diagram-3-fill text-primary me-2"></i>Architecture:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Built an ensemble architecture using pre-trained EfficientNet and Vision Transformer (ViT) nodes with focal loss optimization layers.
-                                </p>
-                            </div>
-
-                            <div class="pt-4 mt-auto border-top">
-                                <strong class="d-block mb-2" style="color: var(--primary-navy);">Tech Stack:</strong>
-                                <div class="mb-3">
-                                    <span class="vibrant-tag">Python</span>
-                                    <span class="vibrant-tag">TensorFlow</span>
-                                    <span class="vibrant-tag">Computer Vision</span>
-                                </div>
-                                <div class="text-end mt-2">
-                                    <a href="https://github.com/AndreasAvgou/Dermoscopic-Melanoma-Image-Classification" target="_blank" class="btn btn-sm text-white px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue); border-radius: 6px;">
-                                        <i class="bi bi-github me-2"></i>Code
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div> 
-            
-            <!-- SYSTEM PROGRAMMING -->
-            <div class="mb-4 mt-5 pt-3">
-                <h2 class="fw-bold" style="color: var(--primary-navy); border-bottom: 2px solid var(--accent-blue); padding-bottom: 10px; display: inline-block;">
-                    <i class="bi bi-terminal-fill text-primary me-2"></i> System Programming
-                </h2>
-            </div>
-
-            <div class="row g-4">
-
-                <!-- Project 6 -->
-                <div class="col-lg-6" data-aos="fade-up">
-                    <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 h-100 d-flex flex-column">
-                        <div class="card-body p-4 d-flex flex-column h-100">
-                            <h3 class="bihelab-title mt-1 mb-4" style="font-size: 1.4rem;">Crypto Analytics & Prediction Platform</h3>
-                            
-                            <div class="mb-3">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-bullseye text-danger me-2"></i>The Challenge:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Orchestrating real-time data streaming architectures with strict low-latency ingestion barriers.
-                                </p>
-                            </div>
-                            <div class="mb-4">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-diagram-3-fill text-primary me-2"></i>Architecture:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Designed a distributed streaming node engine linked to concurrent analytical workers executing rapid time-series predictive modeling.
-                                </p>
-                            </div>
-
-                            <div class="pt-4 mt-auto border-top">
-                                <strong class="d-block mb-2" style="color: var(--primary-navy);">Tech Stack:</strong>
-                                <div class="mb-3">
-                                    <span class="vibrant-tag">Java</span>
-                                    <span class="vibrant-tag">Spring Boot</span>
-                                    <span class="vibrant-tag">Python</span>
-                                    <span class="vibrant-tag">FastAPI</span>
-                                    <span class="vibrant-tag">PostgreSQL</span>
-                                    <span class="vibrant-tag">React</span>
-                                    <span class="vibrant-tag">Tailwind CSS</span>
-                                </div>
-                                <div class="text-end mt-2">
-                                    <a href="https://github.com/AndreasAvgou/Crypto-Analytics-Prediction-Platform" target="_blank" class="btn btn-sm text-white px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue); border-radius: 6px;">
-                                        <i class="bi bi-github me-2"></i>Code
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 7 -->
-                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 h-100 d-flex flex-column">
-                        <div class="card-body p-4 d-flex flex-column h-100">
-                            <h3 class="bihelab-title mt-1 mb-4" style="font-size: 1.4rem;">Real time Monitoring System & Feature Engineering</h3>
-                            
-                            <div class="mb-3">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-bullseye text-danger me-2"></i>The Challenge:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Executing intensive on-the-fly mathematical operations on telemetry data streams without impacting pipeline throughput.
-                                </p>
-                            </div>
-                            <div class="mb-4">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-diagram-3-fill text-primary me-2"></i>Architecture:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Architected a modular parallel data ingestion engine featuring dynamic windowing configurations for custom feature calculation.
-                                </p>
-                            </div>
-
-                            <div class="pt-4 mt-auto border-top">
-                                <strong class="d-block mb-2" style="color: var(--primary-navy);">Tech Stack:</strong>
-                                <div class="mb-3">
-                                    <span class="vibrant-tag">Python</span>
-                                    <span class="vibrant-tag">FastAPI</span>
-                                    <span class="vibrant-tag">NGINX</span>
-                                    <span class="vibrant-tag">Grafana</span>
-                                    <span class="vibrant-tag">SQLite</span>
-                                </div>
-                                <div class="text-end mt-2">
-                                    <a href="https://github.com/AndreasAvgou/Real-time-Monitoring-System-and-Feature-Engineering" target="_blank" class="btn btn-sm text-white px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue); border-radius: 6px;">
-                                        <i class="bi bi-github me-2"></i>Code
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 8 -->
-                <div class="col-lg-6" data-aos="fade-up">
-                    <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 h-100 d-flex flex-column">
-                        <div class="card-body p-4 d-flex flex-column h-100">
-                            <h3 class="bihelab-title mt-1 mb-4" style="font-size: 1.4rem;">Intelligent Tax Filing</h3>
-                            
-                            <div class="mb-3">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-bullseye text-danger me-2"></i>The Challenge:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Parsing intricate legal constraint trees into deterministic software rule sets safely.
-                                </p>
-                            </div>
-                            <div class="mb-4">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-diagram-3-fill text-primary me-2"></i>Architecture:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Engineered a highly secure rule engine managing state transitions with zero external side effects and verifiable validation audits.
-                                </p>
-                            </div>
-
-                            <div class="pt-4 mt-auto border-top">
-                                <strong class="d-block mb-2" style="color: var(--primary-navy);">Tech Stack:</strong>
-                                <div class="mb-3">
-                                    <span class="vibrant-tag">Python</span>
-                                    <span class="vibrant-tag">OpenAI</span>
-                                    <span class="vibrant-tag">FastAPI</span>
-                                    <span class="vibrant-tag">Docker</span>
-                                    <span class="vibrant-tag">React</span>
-                                    <span class="vibrant-tag">Shadcn UI</span>
-                                    <span class="vibrant-tag">Tailwind CSS</span>
-                                </div>
-                                <div class="text-end mt-2">
-                                    <a href="https://github.com/AndreasAvgou/Intelligent-Tax-Filing" target="_blank" class="btn btn-sm text-white px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue); border-radius: 6px;">
-                                        <i class="bi bi-github me-2"></i>Code
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 9 -->
-                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 h-100 d-flex flex-column">
-                        <div class="card-body p-4 d-flex flex-column h-100">
-                            <h3 class="bihelab-title mt-1 mb-4" style="font-size: 1.4rem;">Tutoring System</h3>
-                            
-                            <div class="mb-3">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-bullseye text-danger me-2"></i>The Challenge:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Architecting an intelligent, personalized data relationship structure mapping real-time learning curves.
-                                </p>
-                            </div>
-                            <div class="mb-4">
-                                <h5 class="fw-bold mb-2" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">
-                                    <i class="bi bi-diagram-3-fill text-primary me-2"></i>Architecture:
-                                </h5>
-                                <p class="text-muted" style="line-height: 1.6;">
-                                    Formulated a clean object-oriented data access engine deploying strict relational entity mappings for instant performance scoring.
-                                </p>
-                            </div>
-
-                            <div class="pt-4 mt-auto border-top">
-                                <strong class="d-block mb-2" style="color: var(--primary-navy);">Tech Stack:</strong>
-                                <div class="mb-3">
-                                    <span class="vibrant-tag">Java 25</span>
-                                    <span class="vibrant-tag">Spring Boot 4</span>
-                                    <span class="vibrant-tag">Hibernate</span>
-                                    <span class="vibrant-tag">PostgreSQL</span>
-                                    <span class="vibrant-tag">React</span>
-                                    <span class="vibrant-tag">Shadcn UI</span>
-                                    <span class="vibrant-tag">Docker</span>
-                                </div>
-                                <div class="text-end mt-2">
-                                    <a href="https://github.com/AndreasAvgou/Tutoring-System" target="_blank" class="btn btn-sm text-white px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue); border-radius: 6px;">
-                                        <i class="bi bi-github me-2"></i>Code
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div> 
-
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-cols">
+        <div>
+          <strong>Andreas Avgoustis</strong>
+          <p>AI/ML Engineer &amp; Researcher. Specializing in Bioinformatics, Healthcare Artificial Intelligence &amp; Big Data Science.</p>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-bottom py-5">
-        <div class="container px-4 px-lg-5">
-            <div class="row g-4 text-start">
-                <div class="col-lg-5 mb-3">
-                    <h5 class="text-uppercase"><i class="bi bi-person-badge-fill me-2"></i>Andreas Avgoustis</h5>
-                    <p class="small text-muted mb-0">AI/ML Engineer & Researcher. Specializing in Bioinformatics, Healthcare Artificial Intelligence & Big Data Science.</p>
-                </div>
-                <div class="col-lg-3 mb-3">
-                    <h5 class="text-uppercase"><i class="bi bi-compass-fill me-2"></i>Research & Development</h5>
-                    <ul class="list-unstyled mb-0">
-                        <li><a href="publications.html">Publications</a></li>
-                        <li><a href="projects.html">Projects</a></li>
-                    </ul>
-                </div>
-                <div class="col-lg-4 mb-3">
-                <h5 class="text-uppercase"><i class="bi bi-link-45deg me-2"></i>Profiles</h5>
-                <div class="d-flex flex-column">
-                    <a id="github-link" href="https://github.com/AndreasAvgou" target="_blank"><i class="bi bi-github me-2"></i>GitHub</a>
-                    <a id="ORCID-link" href="https://orcid.org/0009-0004-9230-3056" target="_blank"><i class="bi bi-journal-text me-2"></i>ORCID</a>
-                    <a id="ResearchGate-link" href="https://www.researchgate.net/profile/Andreas-Avgoustis" target="_blank"><i class="bi bi-search me-2"></i>ResearchGate</a>
-                    <a id="Linkedin-link" href="https://www.linkedin.com/in/andreasavgoustis" target="_blank"><i class="bi bi-linkedin me-2"></i>LinkedIn</a>
-                    <a id="Email-link" href="mailto:andavgoustis@ionio.gr"><i class="bi bi-envelope-fill me-2"></i>Email</a>
-                </div>
-            </div>
-            </div>
-            <div id="copyright-text" class="text-center mt-4 border-top border-secondary pt-3 text-muted"></div>
+        <div class="foot-links">
+          <a href="https://github.com/AndreasAvgou"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#github"/></svg>GitHub</a>
+          <a href="https://orcid.org/0009-0004-9230-3056"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#orcid"/></svg>ORCID</a>
+          <a href="https://www.linkedin.com/in/andreasavgoustis"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#linkedin"/></svg>LinkedIn</a>
+          <a href="https://www.researchgate.net/profile/Andreas-Avgoustis"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#researchgate"/></svg>ResearchGate</a>
+          <a href="mailto:andavgoustis@ionio.gr"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#envelope-fill"/></svg>Email</a>
         </div>
-    </footer>
-
-    <script src="static/js/bootstrap.bundle.min.js"></script>
-    <script type="text/javascript" src="static/js/marked.min.js"></script>
-    <script type="text/javascript" src="static/js/js-yaml.min.js"></script>
-    <script type="text/javascript" src="static/js/scripts.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>AOS.init({ duration: 800, once: true });</script>
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <script src="js/particles-config.js"></script>
+      </div>
+      <p class="copy">&copy; 2026 Andreas Avgoustis. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>

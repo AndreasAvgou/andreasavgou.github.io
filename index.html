@@ -1,222 +1,169 @@
 <!DOCTYPE html>
-<html lang="el">
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title id="title">Andreas Avgoustis | Home</title>
-    <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet" />
-    <link type="text/css" href="static/css/styles.css" rel="stylesheet" />
-    <link type="text/css" href="static/css/main.css" rel="stylesheet" />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script>
-        (function() {
-            const savedTheme = localStorage.getItem('theme') || 'light';
-            document.documentElement.setAttribute('data-theme', savedTheme);
-        })();
-    </script>
-    <!-- Google tag-->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9KP8BZ11J3"></script>
-    <script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andreas Avgoustis | AI/ML Engineer &amp; Researcher</title>
+  <meta name="description" content="Andreas Avgoustis is an AI/ML engineer and PhD candidate at the Ionian University, working on healthcare AI, computer vision and natural language processing.">
+  <meta name="author" content="Andreas Avgoustis">
+  <link rel="canonical" href="https://andreasavgou.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://andreasavgou.github.io/">
+  <meta property="og:title" content="Andreas Avgoustis | AI/ML Engineer &amp; Researcher">
+  <meta property="og:description" content="Andreas Avgoustis is an AI/ML engineer and PhD candidate at the Ionian University, working on healthcare AI, computer vision and natural language processing.">
+  <meta property="og:image" content="https://andreasavgou.github.io/static/assets/img/preview-banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="static/assets/favicon.ico">
+  <link rel="preload" href="static/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="static/css/site.css">
+  <script>
+    (function (d) {
+      var saved; try { saved = localStorage.getItem('theme'); } catch (e) {}
+      d.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      d.classList.add('js');
+    })(document.documentElement);
+  </script>
+  <!-- Google Analytics: live site only, so local previews are not counted -->
+  <script>
+    if (location.hostname === 'andreasavgou.github.io') {
+      var ga = document.createElement('script');
+      ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-9KP8BZ11J3';
+      document.head.appendChild(ga);
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      function gtag() { dataLayer.push(arguments); }
       gtag('js', new Date());
-    
       gtag('config', 'G-9KP8BZ11J3');
-    </script>
+    }
+  </script>
+  <script src="static/js/site.js" defer></script>
+  <script src="static/js/hero.js" defer></script>
 </head>
-<body id="page-top">
-    <button id="scrollTop" class="btn btn-primary shadow" style="position:fixed; bottom:20px; right:20px; display:none; border-radius:50%; width:45px; height:45px; z-index:9999;">
-        <i class="bi bi-arrow-up"></i>
-    </button>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <div id="progress-container" style="position:fixed; top:0; left:0; width:100%; height:4px; z-index:20000;">
-        <div id="progress-bar" style="height:100%; width:0%; background:var(--accent-blue);"></div>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html">Andreas Avgoustis</a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="publications.html">Publications</a>
+        <a href="projects.html">Projects</a>
+        <a href="cv.html">Curriculum Vitae</a>
+      </nav>
+      <button class="icon-btn theme-btn" type="button" aria-label="Switch theme">
+        <svg class="i moon" aria-hidden="true"><use href="static/assets/icons.svg#moon-stars-fill"/></svg>
+        <svg class="i sun" aria-hidden="true"><use href="static/assets/icons.svg#sun-fill"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+        <svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#list"/></svg>
+      </button>
     </div>
+  </header>
 
-    <!-- Navigation-->
-    <nav class="header navbar navbar-expand-lg navbar-light fixed-top shadow-sm" id="mainNav">
-        <div class="container px-4 px-lg-5">
-            <a id="page-top-title" class="navbar-brand fw-bold" href="index.html"></a>
-            <button class="navbar-toggler" type="button" 
-                data-bs-toggle="collapse" 
-                data-bs-target="#navbarResponsive" 
-                aria-controls="navbarResponsive" 
-                aria-expanded="false" 
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto my-2 my-lg-0">
-                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="publications">Publications</a></li>
-                    <li class="nav-item"><a class="nav-link" href="projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="cv">Curriculum Vitae</a></li>
-                    <li class="nav-item"><button id="theme-toggle" class="nav-link"><span id="theme-icon">🌙</span></button></li>
-                </ul>
-            </div>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Andreas Avgoustis</h1>
+          <p class="role">AI/ML Engineer &amp; Researcher</p>
+          <p class="lead">PhD candidate in Informatics at the Ionian University and doctoral researcher at the Bioinformatics &amp; Human Electrophysiology Laboratory (BiHELab).</p>
+          <div class="actions">
+            <a class="btn" href="cv.html"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#file-earmark-person-fill"/></svg>View CV</a>
+            <a class="btn line" href="projects.html"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#cpu-fill"/></svg>Explore Projects</a>
+          </div>
+          <div class="social">
+            <a href="https://github.com/AndreasAvgou" aria-label="GitHub" title="GitHub"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#github"/></svg></a>
+            <a href="https://orcid.org/0009-0004-9230-3056" aria-label="ORCID" title="ORCID"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#orcid"/></svg></a>
+            <a href="https://www.linkedin.com/in/andreasavgoustis" aria-label="LinkedIn" title="LinkedIn"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#linkedin"/></svg></a>
+            <a href="https://www.researchgate.net/profile/Andreas-Avgoustis" aria-label="ResearchGate" title="ResearchGate"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#researchgate"/></svg></a>
+            <a href="mailto:andavgoustis@ionio.gr" aria-label="Email" title="Email"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#envelope-fill"/></svg></a>
+          </div>
         </div>
-    </nav>
-
-    <!-- Header-->
-    <section class="top-section mt-5 d-flex align-items-center" style="min-height: 420px; position: relative;">
-        <div id="particles-js"></div>
-        <div class="top-section-content w-100">
-            <div class="container px-4 px-lg-5">
-                <h1 class="display-4 fw-bold text-white mb-2" style="text-shadow: 0 2px 10px rgba(0,0,0,0.5);">AI/ML Engineer & Researcher</h1>
-            </div>
-        </div>
-    </section>
-    <!-- Avatar-->
-    <div class="container px-4 px-lg-5">
-        <div id="avatar"><img src="static/assets/img/photo.png" alt="Andreas Avgoustis"></div>
-    </div>
-    
-    <!-- Main Content-->
-    <section class="py-5" id="home">
-        <div class="container px-4 px-lg-5">
-            
-            <header><h2 id="home-subtitle" class="d-none"></h2></header>
-            <div class="main-body d-none" id="home-md"></div>
-
-            <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 mb-4" data-aos="fade-up">
-                <div class="card-body p-4 p-lg-5">
-                    <div class="bihelab-subtitle">About Me</div>
-                    <hr class="bihelab-divider">
-                    
-                    <div class="row">
-                        <div class="col-md-7 pe-md-5">
-                            <p class="mb-3">AI/ML Engineer & Researcher with strong academic foundations, currently pursuing a <strong>PhD in Informatics</strong> and holding a <strong>MSc in Big Data Driven Networked Systems</strong>. I am dedicated to translating complex research innovations into production-grade systems that solve real-world challenges.</p>
-                            
-                            <p class="mb-3">My expertise lies in <strong>Deep Learning</strong> and <strong>Computer Vision</strong>, with extensive experience in designing, training, and deploying advanced neural architectures like <strong>CNNs, LSTMs, and Transformers</strong>. I specialize in building <strong>end-to-end</strong> ML pipelines and optimizing performance for real-time applications, leveraging a technical stack that includes <strong>Python, PyTorch, TensorFlow</strong> and <strong>Docker</strong>.</p>
-                            
-                            <p class="mb-4">As a published researcher, I have contributed to diverse fields such as <strong>medical image analysis</strong>, <strong>text simplification</strong>, and <strong>seismology signal processing</strong>. My work focuses on large-scale data processing and multimodal learning, specifically for <strong>healthcare-focused</strong> and <strong>real-time systems</strong>.</p>
-
-                        <div class="mt-4 pt-3 d-flex gap-3 flex-wrap">
-                            <a href="cv.html" class="btn px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue); color: #ffffff; border-radius: 6px;">
-                                <i class="bi bi-file-earmark-person-fill me-2"></i>View CV
-                            </a>
-                            
-                            <a href="projects.html" class="btn btn-outline-primary px-4 py-2 fw-bold shadow-sm project-btn" style="border-radius: 6px;">
-                                <i class="bi bi-cpu-fill me-2"></i>Explore Projects
-                            </a>
-                        </div>
-                        
-                        </div>
-                        
-                        <div class="col-md-5 mt-4 mt-md-0 border-start ps-md-4">
-                            <h5 class="fw-bold mb-4" style="color: var(--primary-navy); font-family: 'Mulish', sans-serif;">Research Interests</h5>
-                            <ul class="bihelab-list">
-                                <li><strong>Healthcare Artificial Intelligence</strong></li>
-                                <li><strong>Bioinformatics</strong></li>
-                                <li><strong>Natural Language Processing</strong></li>
-                                <li><strong>Visual Language Models</strong></li>
-                                <li><strong>Retrieval Augmented Generation</strong></li>
-                                <li><strong>Information Retrieval</strong></li>
-                                <li><strong>Big Data Science</strong></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="row g-4">
-                
-                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card bihelab-card bihelab-card-dark shadow-sm border-0 h-100">
-                        <div class="card-body p-4 p-lg-5">
-                            <div class="bihelab-subtitle">Awards</div>
-                            <hr class="bihelab-divider">
-                            
-                            <div class="mb-5">
-                                <div class="p-3 mb-3 rounded" style="background: rgba(255,255,255,0.05); border-left: 4px solid var(--accent-blue);">
-                                    <i class="bi bi-trophy-fill me-2" style="color: var(--accent-blue);"></i>
-                                    <strong>Top Tier Graduate (GPA: 9.47/10)</strong> – Class of 2024
-                                </div>
-                                <div class="p-3 rounded" style="background: rgba(255,255,255,0.05); border-left: 4px solid var(--accent-blue);">
-                                    <i class="bi bi-star-fill me-2" style="color: var(--accent-blue);"></i>
-                                    <strong>Perfect Thesis Scores (10/10)</strong> – Applied ML & Healthcare AI
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card bihelab-card shadow-sm border-0 h-100">
-                        <div class="card-body p-4 p-lg-5">
-                            <div class="bihelab-subtitle">Skills & Tools</div>
-                            <hr class="bihelab-divider">
-                            
-                            <p class="text-muted mb-4">Programming languages, frameworks, and technologies utilized in my research and software development projects.</p>
-
-                          
-                            <div class="d-flex flex-wrap gap-2 mt-4">
-                                <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" class="rounded shadow-sm" alt="Python">
-                                <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" class="rounded shadow-sm" alt="PyTorch">
-                                <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" class="rounded shadow-sm" alt="TensorFlow">
-                                <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" class="rounded shadow-sm" alt="Java">
-                                <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" class="rounded shadow-sm" alt="Spring">
-                                <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" class="rounded shadow-sm" alt="PowerShell">
-                                <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" class="rounded shadow-sm" alt="Dart">
-                                <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" class="rounded shadow-sm" alt="Flutter">
-                                <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" class="rounded shadow-sm" alt="Jupyter">
-                                <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" class="rounded shadow-sm" alt="Power BI">
-                                <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" class="rounded shadow-sm" alt="Microsoft SQL Server">
-                                <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" class="rounded shadow-sm" alt="PostgreSQL">
-                                <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" class="rounded shadow-sm" alt="Docker">
-                                <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" class="rounded shadow-sm" alt="Git">
-                                <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" class="rounded shadow-sm" alt="React">
-                                <img src="https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF?style=for-the-badge&logo=adobe-premiere-pro&logoColor=white" class="rounded shadow-sm" alt="Adobe Premiere Pro">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div> 
-
-        </div>
+        <div class="chip"><img src="static/assets/img/profile.webp" width="640" height="640" alt="Portrait of Andreas Avgoustis"></div>
+      </div>
     </section>
 
-    <!--Footer-->
-    <footer class="bg-bottom py-5">
-        <div class="container px-4 px-lg-5">
-            <div class="row g-4 text-start">
-                <div class="col-lg-5 mb-3">
-                    <h5 class="text-uppercase"><i class="bi bi-person-badge-fill me-2"></i>Andreas Avgoustis</h5>
-                    <p class="small text-muted mb-0">AI/ML Engineer & Researcher. Specializing in Bioinformatics, Healthcare Artificial Intelligence & Big Data Science.</p>
-                </div>
-               <div class="col-lg-3 mb-3">
-                    <h5 class="text-uppercase"><i class="bi bi-compass-fill me-2"></i>Research & Development</h5>
-                    <ul class="list-unstyled mb-0">
-                        
-                        <li><a href="publications">Publications</a></li>
-                        <li><a href="projects">Projects</a></li>
-                    </ul>
-                </div>
-                <div class="col-lg-4 mb-3">
-                    <h5 class="text-uppercase"><i class="bi bi-link-45deg me-2"></i>Profiles</h5>
-                    <div class="d-flex flex-column">
-                        <a id="github-link" href="https://github.com/AndreasAvgou" target="_blank"><i class="bi bi-github me-2"></i>GitHub</a>
-                        <a id="ORCID-link" href="https://orcid.org/0009-0004-9230-3056" target="_blank"><i class="bi bi-journal-text me-2"></i>ORCID</a>
-                        <a id="ResearchGate-link" href="https://www.researchgate.net/profile/Andreas-Avgoustis" target="_blank"><i class="bi bi-search me-2"></i>ResearchGate</a>
-                        <a id="Linkedin-link" href="https://www.linkedin.com/in/andreasavgoustis" target="_blank"><i class="bi bi-linkedin me-2"></i>LinkedIn</a>
-                        <a id="Email-link" href="mailto:andavgoustis@ionio.gr"><i class="bi bi-envelope-fill me-2"></i>Email</a>
-                    </div>
-                </div>
-            </div>
-            <div id="copyright-text" class="text-center mt-4 border-top border-secondary pt-3 text-muted"></div>
-        </div>
-    </footer>
+    <div class="wrap home">
+      <section class="card about">
+        <h2>About me</h2>
+        <p>AI/ML Engineer &amp; Researcher with strong academic foundations, currently pursuing a <strong>PhD in Informatics</strong> and holding an <strong>MSc in Big Data Driven Networked Systems</strong>. I am dedicated to translating complex research innovations into production-grade systems that solve real-world challenges.</p>
+        <p>My expertise lies in <strong>Deep Learning</strong> and <strong>Computer Vision</strong>, with extensive experience in designing, training, and deploying advanced neural architectures like <strong>CNNs, LSTMs, and Transformers</strong>. I specialize in building <strong>end-to-end</strong> ML pipelines and optimizing performance for real-time applications, leveraging a technical stack that includes <strong>Python, PyTorch, TensorFlow</strong> and <strong>Docker</strong>.</p>
+        <p>As a published researcher, I have contributed to diverse fields such as <strong>medical image analysis</strong>, <strong>text simplification</strong>, and <strong>seismology signal processing</strong>. My work focuses on large-scale data processing and multimodal learning, specifically for <strong>healthcare-focused</strong> and <strong>real-time systems</strong>.</p>
+      </section>
 
-    <script src="static/js/bootstrap.bundle.min.js"></script>
-    <script type="text/javascript" src="static/js/marked.min.js"></script>
-    <script type="text/javascript" src="static/js/js-yaml.min.js"></script>
-    <script type="text/javascript" src="static/js/scripts.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>AOS.init({ duration: 800, once: true });</script>
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <script src="js/particles-config.js"></script>
+      <section class="card interests">
+        <h2>Research interests</h2>
+        <ul>
+          <li>Healthcare Artificial Intelligence</li>
+          <li>Bioinformatics</li>
+          <li>Natural Language Processing</li>
+          <li>Visual Language Models</li>
+          <li>Retrieval Augmented Generation</li>
+          <li>Information Retrieval</li>
+          <li>Big Data Science</li>
+        </ul>
+      </section>
+
+      <section class="card latest">
+        <div class="card-head"><h2>Latest publications</h2><a href="publications.html">All publications</a></div>
+        <ul>
+            <li><span class="year">2026</span><div><h3>Visual Speech Recognition for Enhancing Communication in Post-Tracheostomy Patients</h3><p class="muted">GeNeDis 2026. Accepted, in press</p></div></li>
+            <li><span class="year">2024</span><div><h3><a href="https://doi.org/10.3390/info15080500">Bridging Linguistic Gaps: Developing a Greek Text Simplification Dataset</a></h3><p class="muted">Information, 15(8), 500</p></div></li>
+            <li><span class="year">2024</span><div><h3><a href="https://doi.org/10.1007/978-3-031-63211-2_15">Optimization of Healthcare Process Management Using Machine Learning</a></h3><p class="muted">Artificial Intelligence Applications and Innovations (AIAI 2024), IFIP AICT vol. 711, Springer</p></div></li>
+        </ul>
+      </section>
+
+      <section class="card dark awards">
+        <h2>Awards</h2>
+        <ul>
+          <li><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#trophy-fill"/></svg><div><strong>Top Tier Graduate (GPA: 9.47/10)</strong><span class="muted">Class of 2024</span></div></li>
+          <li><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#star-fill"/></svg><div><strong>Perfect Thesis Scores (10/10)</strong><span class="muted">Applied ML &amp; Healthcare AI</span></div></li>
+        </ul>
+      </section>
+
+      <section class="card skills">
+        <h2>Skills &amp; tools</h2>
+        <ul>
+          <li style="--c:#3776ab"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#python"/></svg>Python</li>
+          <li style="--c:#ee4c2c"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#pytorch"/></svg>PyTorch</li>
+          <li style="--c:#ff6f00"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#tensorflow"/></svg>TensorFlow</li>
+          <li style="--c:#e07b00"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#openjdk"/></svg>Java</li>
+          <li style="--c:#6db33f"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#spring"/></svg>Spring</li>
+          <li style="--c:#5391fe"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#powershell"/></svg>PowerShell</li>
+          <li style="--c:#0a8fd8"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#dart"/></svg>Dart</li>
+          <li style="--c:#2a9fe0"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#flutter"/></svg>Flutter</li>
+          <li style="--c:#f37626"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#jupyter"/></svg>Jupyter</li>
+          <li style="--c:#d9a800"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#powerbi"/></svg>Power BI</li>
+          <li style="--c:#d9403d"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#microsoftsqlserver"/></svg>Microsoft SQL Server</li>
+          <li style="--c:#4169e1"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#postgresql"/></svg>PostgreSQL</li>
+          <li style="--c:#2496ed"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#docker"/></svg>Docker</li>
+          <li style="--c:#f05032"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#git"/></svg>Git</li>
+          <li style="--c:#1fa9cc"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#react"/></svg>React</li>
+          <li style="--c:#8f8ff5"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#adobepremierepro"/></svg>Adobe Premiere Pro</li>
+          <li style="--c:#4f83b0"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#davinciresolve"/></svg>DaVinci Resolve</li>
+          <li style="--c:var(--ink)"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#unrealengine"/></svg>Unreal Engine 5</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-cols">
+        <div>
+          <strong>Andreas Avgoustis</strong>
+          <p>AI/ML Engineer &amp; Researcher. Specializing in Bioinformatics, Healthcare Artificial Intelligence &amp; Big Data Science.</p>
+        </div>
+        <div class="foot-links">
+          <a href="https://github.com/AndreasAvgou"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#github"/></svg>GitHub</a>
+          <a href="https://orcid.org/0009-0004-9230-3056"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#orcid"/></svg>ORCID</a>
+          <a href="https://www.linkedin.com/in/andreasavgoustis"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#linkedin"/></svg>LinkedIn</a>
+          <a href="https://www.researchgate.net/profile/Andreas-Avgoustis"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#researchgate"/></svg>ResearchGate</a>
+          <a href="mailto:andavgoustis@ionio.gr"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#envelope-fill"/></svg>Email</a>
+        </div>
+      </div>
+      <p class="copy">&copy; 2026 Andreas Avgoustis. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>

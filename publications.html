@@ -1,290 +1,199 @@
 <!DOCTYPE html>
-<html lang="el">
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title id="title">Publications | Andreas Avgoustis</title>
-    
-    <!-- SEO Tags -->
-    <meta name="description" content="Peer-reviewed publications, journals, and conference papers by Andreas Avgoustis in Machine Learning, Bioinformatics, and Healthcare AI." />
-    <meta name="keywords" content="Andreas Avgoustis, Publications, Papers, Machine Learning, Deep Learning, Bioinformatics, Healthcare AI" />
-    <meta name="author" content="Andreas Avgoustis" />
-    <meta name="robots" content="index, follow" />
-
-    <!--  LinkedIn / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://andreasavgou.github.io/publications" />
-    <meta property="og:title" content="Andreas Avgoustis | Publications" />
-    <meta property="og:description" content="Explore my scientific contributions, peer-reviewed journals, and conference papers." />
-    <meta property="og:image" content="https://andreasavgou.github.io/static/assets/img/preview-banner.jpg" />
-
-    <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet" />
-    <link type="text/css" href="static/css/styles.css" rel="stylesheet" />
-    <link type="text/css" href="static/css/main.css" rel="stylesheet" />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script>
-        (function() {
-            const savedTheme = localStorage.getItem('theme') || 'light';
-            document.documentElement.setAttribute('data-theme', savedTheme);
-        })();
-    </script>
-    <!-- Google tag-->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9KP8BZ11J3"></script>
-    <script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications | Andreas Avgoustis</title>
+  <meta name="description" content="Peer-reviewed publications by Andreas Avgoustis in machine learning, healthcare AI, natural language processing and signal processing.">
+  <meta name="author" content="Andreas Avgoustis">
+  <link rel="canonical" href="https://andreasavgou.github.io/publications.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://andreasavgou.github.io/publications.html">
+  <meta property="og:title" content="Publications | Andreas Avgoustis">
+  <meta property="og:description" content="Peer-reviewed publications by Andreas Avgoustis in machine learning, healthcare AI, natural language processing and signal processing.">
+  <meta property="og:image" content="https://andreasavgou.github.io/static/assets/img/preview-banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="static/assets/favicon.ico">
+  <link rel="preload" href="static/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="static/css/site.css">
+  <script>
+    (function (d) {
+      var saved; try { saved = localStorage.getItem('theme'); } catch (e) {}
+      d.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      d.classList.add('js');
+    })(document.documentElement);
+  </script>
+  <!-- Google Analytics: live site only, so local previews are not counted -->
+  <script>
+    if (location.hostname === 'andreasavgou.github.io') {
+      var ga = document.createElement('script');
+      ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-9KP8BZ11J3';
+      document.head.appendChild(ga);
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      function gtag() { dataLayer.push(arguments); }
       gtag('js', new Date());
-    
       gtag('config', 'G-9KP8BZ11J3');
-    </script>
+    }
+  </script>
+  <script src="static/js/site.js" defer></script>
+  <script src="static/js/hero.js" defer></script>
 </head>
-<body id="page-top">
-    <button id="scrollTop" class="btn btn-primary shadow" style="position:fixed; bottom:20px; right:20px; display:none; border-radius:50%; width:45px; height:45px; z-index:9999;">
-        <i class="bi bi-arrow-up"></i>
-    </button>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <div id="progress-container" style="position:fixed; top:0; left:0; width:100%; height:4px; z-index:20000;">
-        <div id="progress-bar" style="height:100%; width:0%; background:var(--accent-blue);"></div>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html">Andreas Avgoustis</a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="publications.html" aria-current="page">Publications</a>
+        <a href="projects.html">Projects</a>
+        <a href="cv.html">Curriculum Vitae</a>
+      </nav>
+      <button class="icon-btn theme-btn" type="button" aria-label="Switch theme">
+        <svg class="i moon" aria-hidden="true"><use href="static/assets/icons.svg#moon-stars-fill"/></svg>
+        <svg class="i sun" aria-hidden="true"><use href="static/assets/icons.svg#sun-fill"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+        <svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#list"/></svg>
+      </button>
     </div>
+  </header>
 
-    <!-- Navigation-->
-    <nav class="header navbar navbar-expand-lg navbar-light fixed-top shadow-sm" id="mainNav">
-        <div class="container px-4 px-lg-5">
-            <a id="page-top-title" class="navbar-brand fw-bold" href="index.html"></a>
-            <button class="navbar-toggler" type="button" 
-                data-bs-toggle="collapse" 
-                data-bs-target="#navbarResponsive" 
-                aria-controls="navbarResponsive" 
-                aria-expanded="false" 
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto my-2 my-lg-0">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="publications.html">Publications</a></li>
-                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="cv.html">Curriculum Vitae</a></li>
-                    <li class="nav-item"><button id="theme-toggle" class="nav-link"><span id="theme-icon">🌙</span></button></li>
-                </ul>
-            </div>
+  <main id="main">
+    <section class="hero small">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Publications</h1>
+          <p class="lead">Peer-reviewed journals, conferences, and scientific contributions</p>
         </div>
-    </nav>
-
-    <!-- Header-->
-    <section class="top-section mt-5 pt-4" style="min-height: 250px;">
-        <div id="particles-js"></div>
-        <div class="top-section-content text-center">
-            <div class="container px-4 px-lg-5">
-                <h1 class="display-5 fw-bold text-white mb-2" style="text-shadow: 0 2px 10px rgba(0,0,0,0.3);">Publications</h1>
-                <p class="lead text-white-50 mb-0">Peer-reviewed journals, conferences, and scientific contributions</p>
-            </div>
-        </div>
+        <div class="chip" aria-hidden="true"><span><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#journal-text"/></svg></span></div>
+      </div>
     </section>
-
-    <!-- Content-->
-    <section class="py-5" id="publications">
-        <div class="container px-4 px-lg-5">
-            
-            <header><h2 id="publications-subtitle" class="d-none"></h2></header>
-            <div class="main-body d-none" id="publications-md"></div>
-
-            <div class="mb-4 mt-2">
-                <h2 class="fw-bold" style="color: var(--primary-navy); border-bottom: 2px solid var(--accent-blue); padding-bottom: 10px; display: inline-block;">
-                    <i class="bi bi-journal-bookmark-fill text-primary me-2"></i> Scientific Papers
-                </h2>
-            </div>
-
-            <!-- Publication 1 -->
-            <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 mb-4" data-aos="fade-up">
-                <div class="card-body p-4">
-                    <div class="d-flex justify-content-between align-items-start mb-2">
-                        <div class="bihelab-subtitle"><i class="bi bi-file-earmark-text-fill me-1"></i> Conference Paper</div>
-                        <span class="badge rounded-pill" style="background-color: var(--primary-navy); font-size: 0.85rem;">2024</span>
-                    </div>
-                    <h3 class="bihelab-title mt-1 mb-2" style="font-size: 1.4rem;">Optimization of Healthcare Process Management Using Machine Learning</h3>
-                    <p class="text-muted mb-3" style="font-size: 1.05rem;">
-                        <strong>Avgoustis, A.</strong>, Exarchos, T., Vrahatis, A.G., Vlamos, P.
-                    </p>
-                    
-                    <div class="mt-4 pt-3 border-top d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
-                        <div>
-                            <span class="badge" style="background-color: #e0f2fe; color: #0284c7; padding: 8px 12px; font-size: 0.85rem; border-radius: 6px; border: 1px solid #bae6fd;">
-                                IFIP AI Applications and Innovations (AIAI)
-                            </span>
-                        </div>
-                        <div class="d-flex gap-2">
-                            <a href="https://doi.org/10.1007/978-3-031-63211-2_15" target="_blank" class="btn btn-sm px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue) !important; color: #ffffff !important; border-radius: 6px; border: none !important;">
-                                <i class="bi bi-box-arrow-up-right me-2" style="color: #ffffff !important;"></i> Paper
-                            </a>
-                            <button class="btn btn-sm px-4 py-2 fw-bold shadow-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-1" aria-expanded="false" aria-controls="abstract-1" style="background-color: #1e293b !important; color: #ffffff !important; border: 1px solid #38bdf8 !important; border-radius: 6px;">
-                                <i class="bi bi-justify-left me-2" style="color: #ffffff !important;"></i>Abstract
-                            </button>
-                        </div>
-                    </div>
-                    
-                    <div class="collapse mt-3" id="abstract-1">
-                        <div class="card card-body bg-light border-0 shadow-sm" style="font-size: 0.95rem; line-height: 1.6; border-radius: 8px;">
-                            <strong style="color: var(--primary-navy);" class="mb-1">Abstract:</strong> 
-                            Healthcare management plays a crucial role in ensuring the efficient delivery of healthcare services. This responsibility encompasses strategic planning, resource management, and regulatory compliance to enhance patient care outcomes. In this paper, we delve into the multifaceted nature of healthcare management, highlighting the expertise required to optimize processes within dynamic healthcare environments. Furthermore, we explore the potential of machine learning in addressing operational challenges within healthcare. By examining various machine learning algorithms, we identify their advantages and limitations, proposing a structured method of application. Through this analysis, we aim to illuminate how machine learning can minimize patient waiting times and optimize overall healthcare operations. This inspection aims to elucidate how machine learning methodologies can mitigate patient wait times and refine overall healthcare logistics. By amalgamating cutting-edge technologies with strategic methodologies, healthcare entities can leverage the transformative capabilities of machine learning to enhance operational efficiency and elevate the delivery of patient care.
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Publication 2 -->
-            <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 mb-4" data-aos="fade-up" data-aos-delay="100">
-                <div class="card-body p-4">
-                    <div class="d-flex justify-content-between align-items-start mb-2">
-                        <div class="bihelab-subtitle"><i class="bi bi-file-earmark-text-fill me-1"></i> Journal Article</div>
-                        <span class="badge rounded-pill" style="background-color: var(--primary-navy); font-size: 0.85rem;">2024</span>
-                    </div>
-                    <h3 class="bihelab-title mt-1 mb-2" style="font-size: 1.4rem;">Bridging Linguistic Gaps: Developing a Greek Text Simplification Dataset</h3>
-                    <p class="text-muted mb-3" style="font-size: 1.05rem;">
-                        Agathos L, <strong>Avgoustis A</strong>, Kryelesi X, Makridou A, Tzanis I, Mouratidis D, Kermanidis KL, Kanavos A.
-                    </p>
-                    
-                    <div class="mt-4 pt-3 border-top d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
-                        <div>
-                            <span class="badge" style="background-color: #e0f2fe; color: #0284c7; padding: 8px 12px; font-size: 0.85rem; border-radius: 6px; border: 1px solid #bae6fd;">
-                                Information Journal
-                            </span>
-                        </div>
-                        <div class="d-flex gap-2">
-                            <a href="https://doi.org/10.3390/info15080500" target="_blank" class="btn btn-sm px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue) !important; color: #ffffff !important; border-radius: 6px; border: none !important;">
-                                <i class="bi bi-box-arrow-up-right me-2" style="color: #ffffff !important;"></i> Paper
-                            </a>
-                            <button class="btn btn-sm px-4 py-2 fw-bold shadow-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-2" aria-expanded="false" aria-controls="abstract-2" style="background-color: #1e293b !important; color: #ffffff !important; border: 1px solid #38bdf8 !important; border-radius: 6px;">
-                                <i class="bi bi-justify-left me-2" style="color: #ffffff !important;"></i>Abstract
-                            </button>
-                        </div>
-                    </div>
-                    
-                    <div class="collapse mt-3" id="abstract-2">
-                        <div class="card card-body bg-light border-0 shadow-sm" style="font-size: 0.95rem; line-height: 1.6; border-radius: 8px;">
-                            <strong style="color: var(--primary-navy);" class="mb-1">Abstract:</strong> 
-                            Text simplification is crucial in bridging the comprehension gap in today’s information-rich environment. Despite advancements in English text simplification, languages with intricate grammatical structures, such as Greek, often remain under-explored. The complexity of Greek grammar, characterized by its flexible syntactic ordering, presents unique challenges that hinder comprehension for native speakers, learners, tourists, and international students. This paper introduces a comprehensive dataset for Greek text simplification, containing over 7500 sentences across diverse topics such as history, science, and culture, tailored to address these challenges. We outline the methodology for compiling this dataset, including a collection of texts from Greek Wikipedia, their annotation with simplified versions, and the establishment of robust evaluation metrics. Additionally, the paper details the implementation of quality control measures and the application of machine learning techniques to analyze text complexity. Our experimental results demonstrate the dataset’s initial effectiveness and potential in reducing linguistic barriers and enhancing communication, with initial machine learning models showing promising directions for future improvements in classifying text complexity. The development of this dataset marks a significant step toward improving accessibility and comprehension for a broad audience of Greek speakers and learners, fostering a more inclusive society.
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Publication 3 -->
-            <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 mb-4" data-aos="fade-up" data-aos-delay="200">
-                <div class="card-body p-4">
-                    <div class="d-flex justify-content-between align-items-start mb-2">
-                        <div class="bihelab-subtitle"><i class="bi bi-file-earmark-text-fill me-1"></i> Journal Article</div>
-                        <span class="badge rounded-pill" style="background-color: var(--primary-navy); font-size: 0.85rem;">2023</span>
-                    </div>
-                    <h3 class="bihelab-title mt-1 mb-2" style="font-size: 1.4rem;">Identifying Earthquakes in Low-Cost Sensor Signals Contaminated with Vehicular Noise</h3>
-                    <p class="text-muted mb-3" style="font-size: 1.05rem;">
-                        Agathos L, <strong>Avgoustis A</strong>, Avgoustis N, Vlachos I, Karydis I, Avlonitis M.
-                    </p>
-                    
-                    <div class="mt-4 pt-3 border-top d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
-                        <div>
-                            <span class="badge" style="background-color: #e0f2fe; color: #0284c7; padding: 8px 12px; font-size: 0.85rem; border-radius: 6px; border: 1px solid #bae6fd;">
-                                Applied Sciences
-                            </span>
-                        </div>
-                        <div class="d-flex gap-2">
-                            <a href="https://doi.org/10.3390/app131910884" target="_blank" class="btn btn-sm px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue) !important; color: #ffffff !important; border-radius: 6px; border: none !important;">
-                                <i class="bi bi-box-arrow-up-right me-2" style="color: #ffffff !important;"></i> Paper
-                            </a>
-                            <button class="btn btn-sm px-4 py-2 fw-bold shadow-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-3" aria-expanded="false" aria-controls="abstract-3" style="background-color: #1e293b !important; color: #ffffff !important; border: 1px solid #38bdf8 !important; border-radius: 6px;">
-                                <i class="bi bi-justify-left me-2" style="color: #ffffff !important;"></i>Abstract
-                            </button>
-                        </div>
-                    </div>
-
-                    <div class="collapse mt-3" id="abstract-3">
-                        <div class="card card-body bg-light border-0 shadow-sm" style="font-size: 0.95rem; line-height: 1.6; border-radius: 8px;">
-                            <strong style="color: var(--primary-navy);" class="mb-1">Abstract:</strong> 
-                            The importance of monitoring earthquakes for disaster management, public safety, and scientific research can hardly be overstated. The emergence of low-cost seismic sensors offers potential for widespread deployment due to their affordability. Nevertheless, vehicular noise in low-cost seismic sensors presents as a significant challenge in urban environments where such sensors are often deployed. In order to address these challenges, this work proposes the use of an amalgamated deep neural network constituent of a DNN trained on earthquake signals from professional sensory equipment as well as a DNN trained on vehicular signals from low-cost sensors for the purpose of earthquake identification in signals from low-cost sensors contaminated with vehicular noise. To this end, we present low-cost seismic sensory equipment and three discrete datasets that—when the proposed methodology is applied—are shown to significantly outperform a generic stochastic differential model in terms of effectiveness and efficiency.
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Publication 4 -->
-            <div class="card bihelab-card bihelab-card-top-border shadow-sm border-0 mb-4" data-aos="fade-up" data-aos-delay="300">
-                <div class="card-body p-4">
-                    <div class="d-flex justify-content-between align-items-start mb-2">
-                        <div class="bihelab-subtitle"><i class="bi bi-file-earmark-text-fill me-1"></i> Conference Paper</div>
-                        <span class="badge rounded-pill" style="background-color: var(--primary-navy); font-size: 0.85rem;">2021</span>
-                    </div>
-                    <h3 class="bihelab-title mt-1 mb-2" style="font-size: 1.4rem;">Applied Deep learning for categorizing dermoscopic images</h3>
-                    <p class="text-muted mb-3" style="font-size: 1.05rem;">
-                        <strong>A. Avgoustis</strong>, T. Exarchos, K. L. Kermanidis and P. Mylonas.
-                    </p>
-                    
-                    <div class="mt-4 pt-3 border-top d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
-                        <div>
-                            <span class="badge" style="background-color: #e0f2fe; color: #0284c7; padding: 8px 12px; font-size: 0.85rem; border-radius: 6px; border: 1px solid #bae6fd;">
-                                IEEE Semantic and Social Media Adaptation & Personalization (SMAP)
-                            </span>
-                        </div>
-                        <div class="d-flex gap-2">
-                            <a href="https://ieeexplore.ieee.org/document/9610798" target="_blank" class="btn btn-sm px-4 py-2 fw-bold shadow-sm" style="background-color: var(--accent-blue) !important; color: #ffffff !important; border-radius: 6px; border: none !important;">
-                                <i class="bi bi-box-arrow-up-right me-2" style="color: #ffffff !important;"></i> Paper
-                            </a>
-                            <button class="btn btn-sm px-4 py-2 fw-bold shadow-sm" type="button" data-bs-toggle="collapse" data-bs-target="#abstract-4" aria-expanded="false" aria-controls="abstract-4" style="background-color: #1e293b !important; color: #ffffff !important; border: 1px solid #38bdf8 !important; border-radius: 6px;">
-                                <i class="bi bi-justify-left me-2" style="color: #ffffff !important;"></i>Abstract
-                            </button>
-                        </div>
-                    </div>
-
-                    <div class="collapse mt-3" id="abstract-4">
-                        <div class="card card-body bg-light border-0 shadow-sm" style="font-size: 0.95rem; line-height: 1.6; border-radius: 8px;">
-                            <strong style="color: var(--primary-navy);" class="mb-1">Abstract:</strong> 
-                            Melanoma is a serious form of skin cancer that begins in cells known as melanocytes. While it is less common than basal cell carcinoma (BCC) and squamous cell carcinoma (SCC), melanoma is more dangerous because of its ability to spread to other organs more rapidly if it is not treated at an early stage. The basic examination for melanoma is dermoscopy, an image modality of the skin part that is affected. In this work, we propose a new deep learning approach, based on convolutional neural networks, to classify dermoscopic images in one out of 32 categories. An existing dataset, containing 2013 images from different categories of melanoma has been used for the training and validation of our approach.
-                        </div>
-                    </div>
-                </div>
-            </div>
-
+    <div class="wrap stack">
+      <article class="card pub">
+        <p class="pub-top"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#journal-text"/></svg>Conference paper<span class="year">2026</span></p>
+        <h2>Visual Speech Recognition for Enhancing Communication in Post-Tracheostomy Patients</h2>
+        <p class="authors"><strong>Avgoustis, A.</strong>; Pezoulas, V.; Exarchos, T.</p>
+        <div class="pub-foot">
+          <p>GeNeDis 2026, World Congress on Genetics, Geriatrics and Neurodegenerative Diseases Research</p>
+          <span class="tag">Accepted, in press</span>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-bottom py-5">
-        <div class="container px-4 px-lg-5">
-            <div class="row g-4 text-start">
-                <div class="col-lg-5 mb-3">
-                    <h5 class="text-uppercase"><i class="bi bi-person-badge-fill me-2"></i>Andreas Avgoustis</h5>
-                    <p class="small text-muted mb-0">AI/ML Engineer & Researcher. Specializing in Bioinformatics, Healthcare Artificial Intelligence & Big Data Science.</p>
-                </div>
-                <div class="col-lg-3 mb-3">
-                    <h5 class="text-uppercase"><i class="bi bi-compass-fill me-2"></i>Research & Development</h5>
-                    <ul class="list-unstyled mb-0">
-                        <li><a href="publications.html">Publications</a></li>
-                        <li><a href="projects.html">Projects</a></li>
-                    </ul>
-                </div>
-                <div class="col-lg-4 mb-3">
-                <h5 class="text-uppercase"><i class="bi bi-link-45deg me-2"></i>Profiles</h5>
-                <div class="d-flex flex-column">
-                    <a id="github-link" href="https://github.com/AndreasAvgou" target="_blank"><i class="bi bi-github me-2"></i>GitHub</a>
-                    <a id="ORCID-link" href="https://orcid.org/0009-0004-9230-3056" target="_blank"><i class="bi bi-journal-text me-2"></i>ORCID</a>
-                    <a id="ResearchGate-link" href="https://www.researchgate.net/profile/Andreas-Avgoustis" target="_blank"><i class="bi bi-search me-2"></i>ResearchGate</a>
-                    <a id="Linkedin-link" href="https://www.linkedin.com/in/andreasavgoustis" target="_blank"><i class="bi bi-linkedin me-2"></i>LinkedIn</a>
-                    <a id="Email-link" href="mailto:andavgoustis@ionio.gr"><i class="bi bi-envelope-fill me-2"></i>Email</a>
-                </div>
-            </div>
-            </div>
-            <div id="copyright-text" class="text-center mt-4 border-top border-secondary pt-3 text-muted"></div>
+      </article>
+      <article class="card pub">
+        <p class="pub-top"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#journal-text"/></svg>Journal article<span class="year">2024</span></p>
+        <h2>Bridging Linguistic Gaps: Developing a Greek Text Simplification Dataset</h2>
+        <p class="authors">Agathos, L.; <strong>Avgoustis, A.</strong>; Kryelesi, X.; Makridou, A.; Tzanis, I.; Mouratidis, D.; Kermanidis, K.L.; Kanavos, A.</p>
+        <div class="pub-foot">
+          <p>Information, 15(8), 500</p>
+          <div class="actions">
+            <a class="btn" href="https://doi.org/10.3390/info15080500"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#box-arrow-up-right"/></svg>Paper</a>
+            <button class="btn soft" type="button" aria-expanded="false" aria-controls="abs-1"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#text-left"/></svg>Abstract</button>
+            <button class="btn soft" type="button" data-bibtex="bib-1"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#quote"/></svg><span>BibTeX</span></button>
+          </div>
         </div>
-    </footer>
+        <p class="abstract" id="abs-1" hidden>Text simplification is crucial in bridging the comprehension gap in today’s information-rich environment. Despite advancements in English text simplification, languages with intricate grammatical structures, such as Greek, often remain under-explored. The complexity of Greek grammar, characterized by its flexible syntactic ordering, presents unique challenges that hinder comprehension for native speakers, learners, tourists, and international students. This paper introduces a comprehensive dataset for Greek text simplification, containing over 7500 sentences across diverse topics such as history, science, and culture, tailored to address these challenges. We outline the methodology for compiling this dataset, including a collection of texts from Greek Wikipedia, their annotation with simplified versions, and the establishment of robust evaluation metrics. Additionally, the paper details the implementation of quality control measures and the application of machine learning techniques to analyze text complexity. Our experimental results demonstrate the dataset’s initial effectiveness and potential in reducing linguistic barriers and enhancing communication, with initial machine learning models showing promising directions for future improvements in classifying text complexity. The development of this dataset marks a significant step toward improving accessibility and comprehension for a broad audience of Greek speakers and learners, fostering a more inclusive society.</p>
+        <template id="bib-1">@article{agathos2024simplification,
+  title={Bridging Linguistic Gaps: Developing a Greek Text Simplification Dataset},
+  author={Agathos, L. and Avgoustis, A. and Kryelesi, X. and Makridou, A. and Tzanis, I. and Mouratidis, D. and Kermanidis, K.L. and Kanavos, A.},
+  journal={Information},
+  volume={15},
+  number={8},
+  pages={500},
+  year={2024},
+  doi={10.3390/info15080500}
+}</template>
+      </article>
+      <article class="card pub">
+        <p class="pub-top"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#journal-text"/></svg>Conference paper<span class="year">2024</span></p>
+        <h2>Optimization of Healthcare Process Management Using Machine Learning</h2>
+        <p class="authors"><strong>Avgoustis, A.</strong>; Exarchos, T.; Vrahatis, A.G.; Vlamos, P.</p>
+        <div class="pub-foot">
+          <p>Artificial Intelligence Applications and Innovations (AIAI 2024), IFIP AICT vol. 711, Springer</p>
+          <div class="actions">
+            <a class="btn" href="https://doi.org/10.1007/978-3-031-63211-2_15"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#box-arrow-up-right"/></svg>Paper</a>
+            <button class="btn soft" type="button" aria-expanded="false" aria-controls="abs-2"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#text-left"/></svg>Abstract</button>
+            <button class="btn soft" type="button" data-bibtex="bib-2"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#quote"/></svg><span>BibTeX</span></button>
+          </div>
+        </div>
+        <p class="abstract" id="abs-2" hidden>Healthcare management plays a crucial role in ensuring the efficient delivery of healthcare services. This responsibility encompasses strategic planning, resource management, and regulatory compliance to enhance patient care outcomes. In this paper, we delve into the multifaceted nature of healthcare management, highlighting the expertise required to optimize processes within dynamic healthcare environments. Furthermore, we explore the potential of machine learning in addressing operational challenges within healthcare. By examining various machine learning algorithms, we identify their advantages and limitations, proposing a structured method of application. Through this analysis, we aim to illuminate how machine learning can minimize patient waiting times and optimize overall healthcare operations. This inspection aims to elucidate how machine learning methodologies can mitigate patient wait times and refine overall healthcare logistics. By amalgamating cutting-edge technologies with strategic methodologies, healthcare entities can leverage the transformative capabilities of machine learning to enhance operational efficiency and elevate the delivery of patient care.</p>
+        <template id="bib-2">@inproceedings{avgoustis2024healthcare,
+  title={Optimization of Healthcare Process Management Using Machine Learning},
+  author={Avgoustis, A. and Exarchos, T. and Vrahatis, A.G. and Vlamos, P.},
+  booktitle={Artificial Intelligence Applications and Innovations (AIAI 2024)},
+  series={IFIP Advances in Information and Communication Technology},
+  volume={711},
+  publisher={Springer},
+  year={2024},
+  doi={10.1007/978-3-031-63211-2_15}
+}</template>
+      </article>
+      <article class="card pub">
+        <p class="pub-top"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#journal-text"/></svg>Journal article<span class="year">2023</span></p>
+        <h2>Identifying Earthquakes in Low-Cost Sensor Signals Contaminated with Vehicular Noise</h2>
+        <p class="authors">Agathos, L.; <strong>Avgoustis, A.</strong>; Avgoustis, N.; Vlachos, I.; Karydis, I.; Avlonitis, M.</p>
+        <div class="pub-foot">
+          <p>Applied Sciences, 13(19), 10884</p>
+          <div class="actions">
+            <a class="btn" href="https://doi.org/10.3390/app131910884"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#box-arrow-up-right"/></svg>Paper</a>
+            <button class="btn soft" type="button" aria-expanded="false" aria-controls="abs-3"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#text-left"/></svg>Abstract</button>
+            <button class="btn soft" type="button" data-bibtex="bib-3"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#quote"/></svg><span>BibTeX</span></button>
+          </div>
+        </div>
+        <p class="abstract" id="abs-3" hidden>The importance of monitoring earthquakes for disaster management, public safety, and scientific research can hardly be overstated. The emergence of low-cost seismic sensors offers potential for widespread deployment due to their affordability. Nevertheless, vehicular noise in low-cost seismic sensors presents as a significant challenge in urban environments where such sensors are often deployed. In order to address these challenges, this work proposes the use of an amalgamated deep neural network constituent of a DNN trained on earthquake signals from professional sensory equipment as well as a DNN trained on vehicular signals from low-cost sensors for the purpose of earthquake identification in signals from low-cost sensors contaminated with vehicular noise. To this end, we present low-cost seismic sensory equipment and three discrete datasets that—when the proposed methodology is applied—are shown to significantly outperform a generic stochastic differential model in terms of effectiveness and efficiency.</p>
+        <template id="bib-3">@article{agathos2023earthquakes,
+  title={Identifying Earthquakes in Low-Cost Sensor Signals Contaminated with Vehicular Noise},
+  author={Agathos, L. and Avgoustis, A. and Avgoustis, N. and Vlachos, I. and Karydis, I. and Avlonitis, M.},
+  journal={Applied Sciences},
+  volume={13},
+  number={19},
+  pages={10884},
+  year={2023},
+  doi={10.3390/app131910884}
+}</template>
+      </article>
+      <article class="card pub">
+        <p class="pub-top"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#journal-text"/></svg>Conference paper<span class="year">2021</span></p>
+        <h2>Applied Deep Learning for Categorizing Dermoscopic Images</h2>
+        <p class="authors"><strong>Avgoustis, A.</strong>; Exarchos, T.; Kermanidis, K.L.; Mylonas, P.</p>
+        <div class="pub-foot">
+          <p>16th International Workshop on Semantic and Social Media Adaptation &amp; Personalization (IEEE SMAP), pp. 1&ndash;4</p>
+          <div class="actions">
+            <a class="btn" href="https://doi.org/10.1109/SMAP53521.2021.9610798"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#box-arrow-up-right"/></svg>Paper</a>
+            <button class="btn soft" type="button" aria-expanded="false" aria-controls="abs-4"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#text-left"/></svg>Abstract</button>
+            <button class="btn soft" type="button" data-bibtex="bib-4"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#quote"/></svg><span>BibTeX</span></button>
+          </div>
+        </div>
+        <p class="abstract" id="abs-4" hidden>Melanoma is a serious form of skin cancer that begins in cells known as melanocytes. While it is less common than basal cell carcinoma (BCC) and squamous cell carcinoma (SCC), melanoma is more dangerous because of its ability to spread to other organs more rapidly if it is not treated at an early stage. The basic examination for melanoma is dermoscopy, an image modality of the skin part that is affected. In this work, we propose a new deep learning approach, based on convolutional neural networks, to classify dermoscopic images in one out of 32 categories. An existing dataset, containing 2013 images from different categories of melanoma has been used for the training and validation of our approach.</p>
+        <template id="bib-4">@inproceedings{avgoustis2021dermoscopic,
+  title={Applied Deep Learning for Categorizing Dermoscopic Images},
+  author={Avgoustis, A. and Exarchos, T. and Kermanidis, K.L. and Mylonas, P.},
+  booktitle={16th International Workshop on Semantic and Social Media Adaptation \&amp; Personalization (SMAP)},
+  pages={1--4},
+  year={2021},
+  doi={10.1109/SMAP53521.2021.9610798}
+}</template>
+      </article>
+    </div>
+  </main>
 
-    <script src="static/js/bootstrap.bundle.min.js"></script>
-    <script type="text/javascript" src="static/js/marked.min.js"></script>
-    <script type="text/javascript" src="static/js/js-yaml.min.js"></script>
-    <script type="text/javascript" src="static/js/scripts.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>AOS.init({ duration: 800, once: true });</script>
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <script src="js/particles-config.js"></script>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-cols">
+        <div>
+          <strong>Andreas Avgoustis</strong>
+          <p>AI/ML Engineer &amp; Researcher. Specializing in Bioinformatics, Healthcare Artificial Intelligence &amp; Big Data Science.</p>
+        </div>
+        <div class="foot-links">
+          <a href="https://github.com/AndreasAvgou"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#github"/></svg>GitHub</a>
+          <a href="https://orcid.org/0009-0004-9230-3056"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#orcid"/></svg>ORCID</a>
+          <a href="https://www.linkedin.com/in/andreasavgoustis"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#linkedin"/></svg>LinkedIn</a>
+          <a href="https://www.researchgate.net/profile/Andreas-Avgoustis"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#researchgate"/></svg>ResearchGate</a>
+          <a href="mailto:andavgoustis@ionio.gr"><svg class="i" aria-hidden="true"><use href="static/assets/icons.svg#envelope-fill"/></svg>Email</a>
+        </div>
+      </div>
+      <p class="copy">&copy; 2026 Andreas Avgoustis. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>
