@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="el" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Έργα | Ανδρέας Αυγουστής</title>
+  <meta name="description" content="Ερευνητικά έργα και εφαρμογές του Ανδρέα Αυγουστή στη βαθιά μάθηση, τη βιοπληροφορική, την τεχνητή νοημοσύνη στην υγεία και τον προγραμματισμό συστημάτων.">
+  <meta name="author" content="Ανδρέας Αυγουστής">
+  <link rel="canonical" href="https://andreasavgou.github.io/el/projects.html">
+  <link rel="alternate" hreflang="en" href="https://andreasavgou.github.io/projects.html">
+  <link rel="alternate" hreflang="el" href="https://andreasavgou.github.io/el/projects.html">
+  <link rel="alternate" hreflang="x-default" href="https://andreasavgou.github.io/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://andreasavgou.github.io/el/projects.html">
+  <meta property="og:title" content="Έργα | Ανδρέας Αυγουστής">
+  <meta property="og:description" content="Ερευνητικά έργα και εφαρμογές του Ανδρέα Αυγουστή στη βαθιά μάθηση, τη βιοπληροφορική, την τεχνητή νοημοσύνη στην υγεία και τον προγραμματισμό συστημάτων.">
+  <meta property="og:image" content="https://andreasavgou.github.io/static/assets/img/preview-banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../static/assets/favicon.ico">
+  <link rel="preload" href="../static/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../static/css/site.css">
+  <script>
+    (function (d) {
+      var saved; try { saved = localStorage.getItem('theme'); } catch (e) {}
+      d.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      d.classList.add('js');
+    })(document.documentElement);
+  </script>
+  <!-- Google Analytics: live site only, so local previews are not counted -->
+  <script>
+    if (location.hostname === 'andreasavgou.github.io') {
+      var ga = document.createElement('script');
+      ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-9KP8BZ11J3';
+      document.head.appendChild(ga);
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'G-9KP8BZ11J3');
+    }
+  </script>
+  <script src="../static/js/site.js" defer></script>
+  <script src="../static/js/hero.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html">Ανδρέας Αυγουστής</a>
+      <nav class="site-nav" id="site-nav" aria-label="Κύριο μενού">
+        <a href="index.html">Αρχική</a>
+        <a href="publications.html">Δημοσιεύσεις</a>
+        <a href="projects.html" aria-current="page">Έργα</a>
+        <a href="cv.html">Βιογραφικό</a>
+      </nav>
+      <a class="icon-btn lang-btn" href="../projects.html" hreflang="en" lang="en" aria-label="EN: English" title="English">EN</a>
+      <button class="icon-btn theme-btn" type="button" aria-label="Αλλαγή θέματος">
+        <svg class="i moon" aria-hidden="true"><use href="../static/assets/icons.svg#moon-stars-fill"/></svg>
+        <svg class="i sun" aria-hidden="true"><use href="../static/assets/icons.svg#sun-fill"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" type="button" aria-label="Μενού" aria-expanded="false" aria-controls="site-nav">
+        <svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#list"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero small">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Έργα</h1>
+          <p class="lead">Από την ακαδημαϊκή έρευνα σε εφαρμογές του πραγματικού κόσμου</p>
+        </div>
+        <div class="chip" aria-hidden="true"><span><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#cpu-fill"/></svg></span></div>
+      </div>
+    </section>
+    <div class="wrap stack">
+      <h2 class="group-title"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#cpu-fill"/></svg>Μηχανική &amp; Βαθιά Μάθηση</h2>
+      <div class="group">
+        <article class="card project">
+          <h3>Μοντέλα και Εφαρμογές για Ανάγνωση Χειλιών και Αναπαραγωγή Φωνής</h3>
+          <dl>
+            <div><dt>Η πρόκληση</dt><dd>Ανάπτυξη ενός πολυτροπικού χρονικού μοντέλου που ερμηνεύει τις κινήσεις των χειλιών από καρέ βίντεο, χωρίς ήχο.</dd></div>
+            <div><dt>Αρχιτεκτονική</dt><dd>Συνδυασμός οπτικογλωσσικού μοντέλου (VLM) με Retrieval-Augmented Generation (RAG) και ελληνικό μεγάλο γλωσσικό μοντέλο για τη μοντελοποίηση ακολουθιών.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Τεχνολογίες"><li class="tag">Python</li><li class="tag">PyTorch</li><li class="tag">OpenCV</li><li class="tag">CUDA</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Models-and-Applications-for-lip-reading-and-voice-reproduction" aria-label="Κώδικας στο GitHub: Μοντέλα και Εφαρμογές για Ανάγνωση Χειλιών και Αναπαραγωγή Φωνής"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#github"/></svg>Κώδικας</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Ταξινόμηση Δεδομένων Single-Cell RNA-Seq</h3>
+          <dl>
+            <div><dt>Η πρόκληση</dt><dd>Ταξινόμηση κυτταρικών σειρών του εγκεφάλου (αστροκύτταρα, νευρώνες, μικρογλοία κ.ά.) από δεδομένα αλληλούχισης RNA μεμονωμένων κυττάρων (scRNA-seq) υψηλής διάστασης.</dd></div>
+            <div><dt>Αρχιτεκτονική</dt><dd>Ανάπτυξη ενιαίου μοντέλου autoencoder και ταξινομητή, που λειτουργεί σε προφίλ γονιδιακής έκφρασης περίπου 16.678 διαστάσεων.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Τεχνολογίες"><li class="tag">Python</li><li class="tag">TensorFlow</li><li class="tag">NumPy</li><li class="tag">Scikit-Learn</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Single-Cell-RNA-Seq-Classification/tree/main" aria-label="Κώδικας στο GitHub: Ταξινόμηση Δεδομένων Single-Cell RNA-Seq"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#github"/></svg>Κώδικας</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Βελτιστοποίηση της Διαχείρισης Διαδικασιών Υγείας με Μηχανική Μάθηση</h3>
+          <dl>
+            <div><dt>Η πρόκληση</dt><dd>Διαχείριση ασύγχρονων ροών δεδομένων σε συστήματα υγείας, χωρίς καθυστερήσεις από έλλειψη δεδομένων.</dd></div>
+            <div><dt>Αρχιτεκτονική</dt><dd>Ασύγχρονος επεξεργαστής υψηλής απόδοσης χωρίς μπλοκαρίσματα, που αξιοποιεί virtual threads και δομημένη πρόσβαση στα δεδομένα.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Τεχνολογίες"><li class="tag">Python</li><li class="tag">TensorFlow</li><li class="tag">XGBoost</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Optimization-of-healthcare-process-management-using-machine-learning" aria-label="Κώδικας στο GitHub: Βελτιστοποίηση της Διαχείρισης Διαδικασιών Υγείας με Μηχανική Μάθηση"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#github"/></svg>Κώδικας</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Αναγνώριση Σεισμών σε Σήματα Αισθητήρων Χαμηλού Κόστους με Θόρυβο Οχημάτων</h3>
+          <dl>
+            <div><dt>Η πρόκληση</dt><dd>Φιλτράρισμα του έντονου θορύβου από κτίρια και κυκλοφορία σε σεισμικούς αισθητήρες χαμηλού κόστους, για ακριβή ταξινόμηση σεισμικών ανωμαλιών.</dd></div>
+            <div><dt>Αρχιτεκτονική</dt><dd>Προσαρμοσμένα βαθιά συνελικτικά δίκτυα βραχέος χρόνου για φασματικό φιλτράρισμα του σήματος.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Τεχνολογίες"><li class="tag">Python</li><li class="tag">TensorFlow</li><li class="tag">ObsPy</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Identifying-Earthquakes-in-Low-Cost-Sensor-Signals-Contaminated-with-Vehicular-Noise/tree/main" aria-label="Κώδικας στο GitHub: Αναγνώριση Σεισμών σε Σήματα Αισθητήρων Χαμηλού Κόστους με Θόρυβο Οχημάτων"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#github"/></svg>Κώδικας</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Ταξινόμηση Δερματοσκοπικών Εικόνων Μελανώματος</h3>
+          <dl>
+            <div><dt>Η πρόκληση</dt><dd>Εκπαίδευση ενός αξιόπιστου μοντέλου για τη διάγνωση δερματοσκοπικών εικόνων με άνιση κατανομή κλάσεων.</dd></div>
+            <div><dt>Αρχιτεκτονική</dt><dd>Συνδυασμός (ensemble) προεκπαιδευμένων EfficientNet και Vision Transformer (ViT), με βελτιστοποίηση μέσω focal loss.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Τεχνολογίες"><li class="tag">Python</li><li class="tag">TensorFlow</li><li class="tag">Υπολογιστική Όραση</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Dermoscopic-Melanoma-Image-Classification" aria-label="Κώδικας στο GitHub: Ταξινόμηση Δερματοσκοπικών Εικόνων Μελανώματος"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#github"/></svg>Κώδικας</a>
+          </div>
+        </article>
+      </div>
+      <h2 class="group-title"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#terminal-fill"/></svg>Προγραμματισμός Συστημάτων</h2>
+      <div class="group">
+        <article class="card project">
+          <h3>Πλατφόρμα Ανάλυσης και Πρόβλεψης Κρυπτονομισμάτων</h3>
+          <dl>
+            <div><dt>Η πρόκληση</dt><dd>Ενορχήστρωση ροών δεδομένων σε πραγματικό χρόνο, με αυστηρά όρια χαμηλής καθυστέρησης στην εισαγωγή τους.</dd></div>
+            <div><dt>Αρχιτεκτονική</dt><dd>Κατανεμημένη μηχανή ροής δεδομένων, συνδεδεμένη με παράλληλες διεργασίες ανάλυσης που εκτελούν γρήγορα μοντέλα πρόβλεψης χρονοσειρών.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Τεχνολογίες"><li class="tag">Java</li><li class="tag">Spring Boot</li><li class="tag">Python</li><li class="tag">FastAPI</li><li class="tag">PostgreSQL</li><li class="tag">React</li><li class="tag">Tailwind CSS</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Crypto-Analytics-Prediction-Platform" aria-label="Κώδικας στο GitHub: Πλατφόρμα Ανάλυσης και Πρόβλεψης Κρυπτονομισμάτων"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#github"/></svg>Κώδικας</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Σύστημα Παρακολούθησης σε Πραγματικό Χρόνο &amp; Feature Engineering</h3>
+          <dl>
+            <div><dt>Η πρόκληση</dt><dd>Εκτέλεση απαιτητικών υπολογισμών σε ροές δεδομένων τηλεμετρίας, χωρίς να επηρεάζεται η απόδοση του pipeline.</dd></div>
+            <div><dt>Αρχιτεκτονική</dt><dd>Αρθρωτή μηχανή παράλληλης εισαγωγής δεδομένων, με δυναμικά χρονικά παράθυρα για τον υπολογισμό προσαρμοσμένων χαρακτηριστικών.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Τεχνολογίες"><li class="tag">Python</li><li class="tag">FastAPI</li><li class="tag">NGINX</li><li class="tag">Grafana</li><li class="tag">SQLite</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Real-time-Monitoring-System-and-Feature-Engineering" aria-label="Κώδικας στο GitHub: Σύστημα Παρακολούθησης σε Πραγματικό Χρόνο &amp; Feature Engineering"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#github"/></svg>Κώδικας</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Έξυπνη Υποβολή Φορολογικών Δηλώσεων</h3>
+          <dl>
+            <div><dt>Η πρόκληση</dt><dd>Ασφαλής μετατροπή σύνθετων νομικών περιορισμών σε ντετερμινιστικούς κανόνες λογισμικού.</dd></div>
+            <div><dt>Αρχιτεκτονική</dt><dd>Ασφαλής μηχανή κανόνων που διαχειρίζεται τις μεταβάσεις κατάστασης χωρίς εξωτερικές παρενέργειες και με επαληθεύσιμους ελέγχους εγκυρότητας.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Τεχνολογίες"><li class="tag">Python</li><li class="tag">OpenAI</li><li class="tag">FastAPI</li><li class="tag">Docker</li><li class="tag">React</li><li class="tag">Shadcn UI</li><li class="tag">Tailwind CSS</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Intelligent-Tax-Filing" aria-label="Κώδικας στο GitHub: Έξυπνη Υποβολή Φορολογικών Δηλώσεων"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#github"/></svg>Κώδικας</a>
+          </div>
+        </article>
+        <article class="card project">
+          <h3>Σύστημα Διαχείρισης Ιδιαίτερων Μαθημάτων</h3>
+          <dl>
+            <div><dt>Η πρόκληση</dt><dd>Σχεδιασμός μιας έξυπνης, εξατομικευμένης δομής δεδομένων που αποτυπώνει την πορεία μάθησης σε πραγματικό χρόνο.</dd></div>
+            <div><dt>Αρχιτεκτονική</dt><dd>Καθαρό αντικειμενοστραφές επίπεδο πρόσβασης δεδομένων, με αυστηρές σχεσιακές αντιστοιχίσεις οντοτήτων για άμεση βαθμολόγηση της επίδοσης.</dd></div>
+          </dl>
+          <div class="project-foot">
+            <ul class="tags" aria-label="Τεχνολογίες"><li class="tag">Java 25</li><li class="tag">Spring Boot 4</li><li class="tag">Hibernate</li><li class="tag">PostgreSQL</li><li class="tag">React</li><li class="tag">Shadcn UI</li><li class="tag">Docker</li></ul>
+            <a class="btn" href="https://github.com/AndreasAvgou/Tutoring-System" aria-label="Κώδικας στο GitHub: Σύστημα Διαχείρισης Ιδιαίτερων Μαθημάτων"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#github"/></svg>Κώδικας</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-cols">
+        <div>
+          <strong>Ανδρέας Αυγουστής</strong>
+          <p>AI/ML Engineer &amp; Ερευνητής, με εξειδίκευση στη Βιοπληροφορική, την Τεχνητή Νοημοσύνη στην Υγεία και την Επιστήμη Μεγάλων Δεδομένων.</p>
+        </div>
+        <div class="foot-links">
+          <a href="https://github.com/AndreasAvgou"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#github"/></svg>GitHub</a>
+          <a href="https://orcid.org/0009-0004-9230-3056"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#orcid"/></svg>ORCID</a>
+          <a href="https://www.linkedin.com/in/andreasavgoustis"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#linkedin"/></svg>LinkedIn</a>
+          <a href="https://www.researchgate.net/profile/Andreas-Avgoustis"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#researchgate"/></svg>ResearchGate</a>
+          <a href="mailto:andavgoustis@ionio.gr"><svg class="i" aria-hidden="true"><use href="../static/assets/icons.svg#envelope-fill"/></svg>Email</a>
+        </div>
+      </div>
+      <p class="copy">&copy; 2026 Ανδρέας Αυγουστής. Με επιφύλαξη παντός δικαιώματος.</p>
+    </div>
+  </footer>
+</body>
+</html>
