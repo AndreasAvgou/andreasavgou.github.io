@@ -1,10 +1,13 @@
 (() => {
   const root = document.documentElement;
+  const t = root.lang === 'el'
+    ? { light: 'Αλλαγή σε φωτεινό θέμα', dark: 'Αλλαγή σε σκούρο θέμα', copied: 'Αντιγράφηκε', copy: 'Αντιγράψτε την εγγραφή BibTeX:' }
+    : { light: 'Switch to light theme', dark: 'Switch to dark theme', copied: 'Copied', copy: 'Copy the BibTeX entry:' };
 
   /* Theme */
   const themeBtn = document.querySelector('.theme-btn');
   const labelTheme = () => themeBtn.setAttribute('aria-label',
-    root.dataset.theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+    root.dataset.theme === 'dark' ? t.light : t.dark);
   labelTheme();
   themeBtn.addEventListener('click', () => {
     root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
@@ -41,9 +44,9 @@
       const text = document.getElementById(btn.dataset.bibtex).content.textContent.trim();
       try {
         await navigator.clipboard.writeText(text);
-        label.textContent = 'Copied';
+        label.textContent = t.copied;
         setTimeout(() => { label.textContent = 'BibTeX'; }, 2000);
-      } catch (e) { window.prompt('Copy the BibTeX entry:', text); }
+      } catch (e) { window.prompt(t.copy, text); }
     });
   });
 })();

@@ -1,5 +1,7 @@
 /* Instrument Sans (SIL Open Font License), self-hosted */
 @font-face { font-family: "Instrument Sans"; src: url("../fonts/instrument-sans.woff2") format("woff2"); font-weight: 400 700; font-stretch: 75% 100%; font-display: swap; }
+/* Greek letters: Inter (SIL Open Font License), loaded only where Greek appears */
+@font-face { font-family: "Instrument Sans"; src: url("../fonts/inter-greek.woff2") format("woff2"); font-weight: 400 700; font-stretch: 75% 100%; font-display: swap; size-adjust: 96%; unicode-range: U+0370-03FF, U+1F00-1FFF; }
 
 /* ---------- Theme ---------- */
 :root {
@@ -68,6 +70,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .site-nav a[aria-current] { color: var(--accent); background: var(--accent-soft); }
 .icon-btn { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: 10px; background: none; color: var(--muted); font-size: 1.1rem; }
 .icon-btn:hover { color: var(--ink); background: var(--bg); }
+.lang-btn { font-size: .95rem; font-weight: 650; text-decoration: none; }
 .menu-btn { display: none; font-size: 1.5rem; }
 :root[data-theme="dark"] .moon, :root:not([data-theme="dark"]) .sun { display: none; }
 
@@ -255,7 +258,7 @@ html:not(.js) button.btn { display: none; }
 
 @page { margin: 15mm; }
 @media print {
-  :root, :root[data-theme="dark"] { --bg: #fff; --card: #fff; --ink: #000; --muted: #333; --line: #ccc; --accent: #024d78; --accent-soft: #eee; --navy: #fff; --on-navy: #000; --on-navy-2: #333; --sky: #024d78; --shadow: none; }
+  :root, :root[data-theme="dark"] { color-scheme: light; --bg: #fff; --card: #fff; --ink: #000; --muted: #333; --line: #ccc; --accent: #024d78; --accent-soft: #eee; --navy: #fff; --on-navy: #000; --on-navy-2: #333; --sky: #024d78; --shadow: none; }
   body { font-size: 10pt; line-height: 1.4; }
   .site-head, .site-foot, .actions, .chip, .signal, .skip, .profile img { display: none; }
   .wrap { width: 100%; }
